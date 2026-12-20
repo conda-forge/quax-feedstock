@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.6"
+  version: "0.4.7"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/q/quax/quax-${{ version }}.tar.gz
-  sha256: 994f0a8ae909c33c729adca07921b78314b5fd9d71aa9b4f135e9e409a192bae
+  sha256: 76e9c5bdd8c2e502d80341a297bb4fb5cf00be8fd94b8b482733e627b7e07389
 
 build:
   number: 0
